@@ -1,0 +1,39 @@
+{
+  "engine": "version: 1.1.0 (build 12774, commit 171527522)",
+  "hardware": {
+    "Chip": "Apple M4 Pro",
+    "Memory": "24 GB"
+  },
+  "model": "Qwen2.5-1.5B-Instruct-GGUF",
+  "model_source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9",
+  "models": {
+    "Q4_K_M": {
+      "file": "models/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+      "bytes": 1117320736
+    },
+    "Q8_0": {
+      "file": "models/qwen2.5-1.5b-instruct-q8_0.gguf",
+      "sha256": "d7efb072e7724d25048a4fda0a3e10b04bdef5d06b1403a1c93bd9f1240a63c8",
+      "bytes": 1894532128
+    }
+  },
+  "temperature": 0,
+  "seed": 42,
+  "repeats": 3,
+  "context_size": 12288,
+  "threads": 8,
+  "flash_attention": "auto",
+  "cache_prompt": true,
+  "ignore_eos": true,
+  "prompts": {
+    "short": {
+      "sha256": "a106fdcfdec5773b5e3c7742a7ef8ec1076249453b5ec9c5a6d1f53950515530",
+      "characters": 377
+    },
+    "long": {
+      "sha256": "cfcb705596e2218b1f003661d03495e5cdb883120345258ec177f46e2887b18c",
+      "characters": 9989
+    }
+  }
+}
